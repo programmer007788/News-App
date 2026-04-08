@@ -1,0 +1,364 @@
+[
+  {
+    "title": "Top Stories",
+    "data": [
+      {
+        "id": "news-1",
+        "title": "Breaking News: Flutter has Officially Released with Major Updates and New Features",
+        "body": "## Introduction\n\nflutter has just been released, and it\\'s packed with powerful updates that promise to make building modern web and android applications easier and more efficient than ever before. This latest version introduces several long-awaited features, improvements, and optimizations to enhance performance, developer experience, and overall flexibility. Let\\'s dive into some of the most exciting changes in **Flutter 1.9**.\n\n## New Features and Enhancements\n\n### 1. Flutter Material Components\n\nOne of the most exciting new features in flutter is **Flutter Server Components**. This feature allows developers to offload the rendering of certain components to the server, which helps to speed up the initial page load and improve performance. By rendering server-side content as streams, React 19 allows for more efficient and faster data fetching and rendering, especially for large and complex applications. With React Server Components, it\\'s now possible to write even more dynamic and interactive UIs that can fetch data and render on the server, reducing client-side load.\n\n### 2. Concurrent Mode Improvements\n\nFlutter also brings major updates to **Concurrent Mode**, which helps apps stay responsive and smooth even during complex rendering tasks. With these improvements, It is smarter in prioritizing updates to the UI and ensuring smoother transitions between states, especially in interactive applications. This reduces the time the user has to wait for an app to react to input, thus improving the overall user experience.\n\n### 3. Better Error Boundaries\n\nError boundaries have received a major upgrade in Flutter. Previously, handling errors in React was a bit tricky, especially when errors occurred in deeply nested components. Now, React 19 makes it easier to catch and handle errors in specific parts of your component tree using a more intuitive error boundary API. This makes debugging and preventing crashes a lot easier.\n\n### 4. Flutter 4 introduces a host of performance optimizations that make your applications faster and more efficient. The new updates ensure better type inference, improved types for hooks, and a smoother development experience for Dart users. If you\\'re working with web, flutter will make your codebase more robust and easier to maintain.\n\n### 5. Performance Optimizations\n\nFlutter 4 introduces a host of **performance optimizations** that make your applications faster and more efficient. From reduced bundle sizes to more intelligent re-rendering strategies, the updates focus on improving Flutter\\'s core rendering performance, especially for complex applications with large data sets. This ensures that Flutter apps remain fast and responsive, even as they scale.\n\n## Developer Tools Enhancements\n\nFlutter DevTools have also seen a major update, with new features aimed at improving debugging and profiling. The updated DevTools now offer better support for Concurrent Mode and Suspense, helping developers visualize how React is scheduling and rendering updates. The new profiler tools allow for better tracking of component render times and behavior, making it easier to pinpoint performance bottlenecks.\n\n## Conclusion\n\nFlutter is shaping up to be a major release, and with its new features, performance improvements, and enhanced developer tools, it\\'s clear that the developer team is focused on making development faster, more efficient, and more enjoyable. Whether you\\'re building a new project or upgrading an existing one, Flutter 4 is sure to provide the tools you need to build cutting-edge, high-performance applications.\n\nFor more details on the full release, check out the official flutter website.",
+        "image": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/images/1.jpg",
+        "created_at": "2025-03-07T02:00:00Z",
+        "author": {
+          "id": "author-1",
+          "name": "Avik R"
+        },
+        "publisher": {
+          "id": "publisher-1",
+          "name": "The Wall Street Journal"
+        }
+      },
+      {
+        "id": "news-2",
+        "title": "Next.js 15 Unveils Revolutionary Server Components with Enhanced Performance and Flexibility",
+        "body": "## Introduction\n\nflutter has just been released, and it\\'s packed with powerful updates that promise to make building modern web and android applications easier and more efficient than ever before. This latest version introduces several long-awaited features, improvements, and optimizations to enhance performance, developer experience, and overall flexibility. Let\\'s dive into some of the most exciting changes in **Flutter 1.9**.\n\n## New Features and Enhancements\n\n### 1. Flutter Material Components\n\nOne of the most exciting new features in flutter is **Flutter Server Components**. This feature allows developers to offload the rendering of certain components to the server, which helps to speed up the initial page load and improve performance. By rendering server-side content as streams, React 19 allows for more efficient and faster data fetching and rendering, especially for large and complex applications. With React Server Components, it\\'s now possible to write even more dynamic and interactive UIs that can fetch data and render on the server, reducing client-side load.\n\n### 2. Concurrent Mode Improvements\n\nFlutter also brings major updates to **Concurrent Mode**, which helps apps stay responsive and smooth even during complex rendering tasks. With these improvements, It is smarter in prioritizing updates to the UI and ensuring smoother transitions between states, especially in interactive applications. This reduces the time the user has to wait for an app to react to input, thus improving the overall user experience.\n\n### 3. Better Error Boundaries\n\nError boundaries have received a major upgrade in Flutter. Previously, handling errors in React was a bit tricky, especially when errors occurred in deeply nested components. Now, React 19 makes it easier to catch and handle errors in specific parts of your component tree using a more intuitive error boundary API. This makes debugging and preventing crashes a lot easier.\n\n### 4. Flutter 4 introduces a host of performance optimizations that make your applications faster and more efficient. The new updates ensure better type inference, improved types for hooks, and a smoother development experience for Dart users. If you\\'re working with web, flutter will make your codebase more robust and easier to maintain.\n\n### 5. Performance Optimizations\n\nFlutter 4 introduces a host of **performance optimizations** that make your applications faster and more efficient. From reduced bundle sizes to more intelligent re-rendering strategies, the updates focus on improving Flutter\\'s core rendering performance, especially for complex applications with large data sets. This ensures that Flutter apps remain fast and responsive, even as they scale.\n\n## Developer Tools Enhancements\n\nFlutter DevTools have also seen a major update, with new features aimed at improving debugging and profiling. The updated DevTools now offer better support for Concurrent Mode and Suspense, helping developers visualize how React is scheduling and rendering updates. The new profiler tools allow for better tracking of component render times and behavior, making it easier to pinpoint performance bottlenecks.\n\n## Conclusion\n\nFlutter is shaping up to be a major release, and with its new features, performance improvements, and enhanced developer tools, it\\'s clear that the developer team is focused on making development faster, more efficient, and more enjoyable. Whether you\\'re building a new project or upgrading an existing one, Flutter 4 is sure to provide the tools you need to build cutting-edge, high-performance applications.\n\nFor more details on the full release, check out the official flutter website.",
+        "image": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/images/2.jpg",
+        "created_at": "2025-03-07T04:00:00Z",
+        "author": {
+          "id": "author-2",
+          "name": "Avik R"
+        },
+        "publisher": {
+          "id": "publisher-2",
+          "name": "The Times"
+        }
+      },
+      {
+        "id": "news-3",
+        "title": "New Developments in React Native: Exciting Features and Improvements Revealed",
+        "body": "## Introduction\n\nflutter has just been released, and it\\'s packed with powerful updates that promise to make building modern web and android applications easier and more efficient than ever before. This latest version introduces several long-awaited features, improvements, and optimizations to enhance performance, developer experience, and overall flexibility. Let\\'s dive into some of the most exciting changes in **Flutter 1.9**.\n\n## New Features and Enhancements\n\n### 1. Flutter Material Components\n\nOne of the most exciting new features in flutter is **Flutter Server Components**. This feature allows developers to offload the rendering of certain components to the server, which helps to speed up the initial page load and improve performance. By rendering server-side content as streams, React 19 allows for more efficient and faster data fetching and rendering, especially for large and complex applications. With React Server Components, it\\'s now possible to write even more dynamic and interactive UIs that can fetch data and render on the server, reducing client-side load.\n\n### 2. Concurrent Mode Improvements\n\nFlutter also brings major updates to **Concurrent Mode**, which helps apps stay responsive and smooth even during complex rendering tasks. With these improvements, It is smarter in prioritizing updates to the UI and ensuring smoother transitions between states, especially in interactive applications. This reduces the time the user has to wait for an app to react to input, thus improving the overall user experience.\n\n### 3. Better Error Boundaries\n\nError boundaries have received a major upgrade in Flutter. Previously, handling errors in React was a bit tricky, especially when errors occurred in deeply nested components. Now, React 19 makes it easier to catch and handle errors in specific parts of your component tree using a more intuitive error boundary API. This makes debugging and preventing crashes a lot easier.\n\n### 4. Flutter 4 introduces a host of performance optimizations that make your applications faster and more efficient. The new updates ensure better type inference, improved types for hooks, and a smoother development experience for Dart users. If you\\'re working with web, flutter will make your codebase more robust and easier to maintain.\n\n### 5. Performance Optimizations\n\nFlutter 4 introduces a host of **performance optimizations** that make your applications faster and more efficient. From reduced bundle sizes to more intelligent re-rendering strategies, the updates focus on improving Flutter\\'s core rendering performance, especially for complex applications with large data sets. This ensures that Flutter apps remain fast and responsive, even as they scale.\n\n## Developer Tools Enhancements\n\nFlutter DevTools have also seen a major update, with new features aimed at improving debugging and profiling. The updated DevTools now offer better support for Concurrent Mode and Suspense, helping developers visualize how React is scheduling and rendering updates. The new profiler tools allow for better tracking of component render times and behavior, making it easier to pinpoint performance bottlenecks.\n\n## Conclusion\n\nFlutter is shaping up to be a major release, and with its new features, performance improvements, and enhanced developer tools, it\\'s clear that the developer team is focused on making development faster, more efficient, and more enjoyable. Whether you\\'re building a new project or upgrading an existing one, Flutter 4 is sure to provide the tools you need to build cutting-edge, high-performance applications.\n\nFor more details on the full release, check out the official flutter website.",
+        "image": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/images/3.jpg",
+        "created_at": "2025-03-06T12:00:00Z",
+        "author": {
+          "id": "author-3",
+          "name": "Avik R"
+        },
+        "publisher": {
+          "id": "publisher-3",
+          "name": "BBC News"
+        }
+      },
+      {
+        "id": "news-11",
+        "title": "AI Breakthrough: OpenAI Announces GPT-5 with Human-Level Reasoning Capabilities",
+        "body": "## Introduction\n\nflutter has just been released, and it\\'s packed with powerful updates that promise to make building modern web and android applications easier and more efficient than ever before. This latest version introduces several long-awaited features, improvements, and optimizations to enhance performance, developer experience, and overall flexibility. Let\\'s dive into some of the most exciting changes in **Flutter 1.9**.\n\n## New Features and Enhancements\n\n### 1. Flutter Material Components\n\nOne of the most exciting new features in flutter is **Flutter Server Components**. This feature allows developers to offload the rendering of certain components to the server, which helps to speed up the initial page load and improve performance. By rendering server-side content as streams, React 19 allows for more efficient and faster data fetching and rendering, especially for large and complex applications. With React Server Components, it\\'s now possible to write even more dynamic and interactive UIs that can fetch data and render on the server, reducing client-side load.\n\n### 2. Concurrent Mode Improvements\n\nFlutter also brings major updates to **Concurrent Mode**, which helps apps stay responsive and smooth even during complex rendering tasks. With these improvements, It is smarter in prioritizing updates to the UI and ensuring smoother transitions between states, especially in interactive applications. This reduces the time the user has to wait for an app to react to input, thus improving the overall user experience.\n\n### 3. Better Error Boundaries\n\nError boundaries have received a major upgrade in Flutter. Previously, handling errors in React was a bit tricky, especially when errors occurred in deeply nested components. Now, React 19 makes it easier to catch and handle errors in specific parts of your component tree using a more intuitive error boundary API. This makes debugging and preventing crashes a lot easier.\n\n### 4. Flutter 4 introduces a host of performance optimizations that make your applications faster and more efficient. The new updates ensure better type inference, improved types for hooks, and a smoother development experience for Dart users. If you\\'re working with web, flutter will make your codebase more robust and easier to maintain.\n\n### 5. Performance Optimizations\n\nFlutter 4 introduces a host of **performance optimizations** that make your applications faster and more efficient. From reduced bundle sizes to more intelligent re-rendering strategies, the updates focus on improving Flutter\\'s core rendering performance, especially for complex applications with large data sets. This ensures that Flutter apps remain fast and responsive, even as they scale.\n\n## Developer Tools Enhancements\n\nFlutter DevTools have also seen a major update, with new features aimed at improving debugging and profiling. The updated DevTools now offer better support for Concurrent Mode and Suspense, helping developers visualize how React is scheduling and rendering updates. The new profiler tools allow for better tracking of component render times and behavior, making it easier to pinpoint performance bottlenecks.\n\n## Conclusion\n\nFlutter is shaping up to be a major release, and with its new features, performance improvements, and enhanced developer tools, it\\'s clear that the developer team is focused on making development faster, more efficient, and more enjoyable. Whether you\\'re building a new project or upgrading an existing one, Flutter 4 is sure to provide the tools you need to build cutting-edge, high-performance applications.\n\nFor more details on the full release, check out the official flutter website.",
+        "image": "https://picsum.photos/id/237/200/300",
+        "created_at": "2025-03-08T06:00:00Z",
+        "author": {
+          "id": "author-6",
+          "name": "Writer 6"
+        },
+        "publisher": {
+          "id": "publisher-6",
+          "name": "TechCrunch"
+        }
+      },
+      {
+        "id": "news-12",
+        "title": "Global Markets Rally as Inflation Drops to Record Low in 2025",
+        "body": "Looong text",
+        "image": "https://picsum.photos/seed/picsum/200/300",
+        "created_at": "2025-03-08T08:30:00Z",
+        "author": {
+          "id": "author-7",
+          "name": "Michael"
+        },
+        "publisher": {
+          "id": "publisher-7",
+          "name": "Financial Times"
+        }
+      },
+      {
+        "id": "news-13",
+        "title": "NASA Confirms First Human Landing on Mars Scheduled for 2030",
+        "body": "Looong text",
+        "image": "https://picsum.photos/id/59/367/267",
+        "created_at": "2025-03-07T22:00:00Z",
+        "author": {
+          "id": "author-8",
+          "name": "Peter Parker"
+        },
+        "publisher": {
+          "id": "publisher-8",
+          "name": "National Geographic"
+        }
+      },
+      {
+        "id": "news-14",
+        "title": "Apple Vision Pro 2 Rumored to Feature Holographic Display and Neural Interface",
+        "body": "Looong text",
+        "image": "https://picsum.photos/200/300?grayscale",
+        "created_at": "2025-03-07T18:45:00Z",
+        "author": {
+          "id": "author-9",
+          "name": "Captain America"
+        },
+        "publisher": {
+          "id": "publisher-9",
+          "name": "The Verge"
+        }
+      },
+      {
+        "id": "news-15",
+        "title": "Climate Summit 2025: Countries Agree to Drastic Carbon Emission Reductions",
+        "body": "Looong text",
+        "image": "https://picsum.photos/id/870/200/300?grayscale&blur=2",
+        "created_at": "2025-03-07T14:15:00Z",
+        "author": {
+          "id": "author-10",
+          "name": "The Hulk"
+        },
+        "publisher": {
+          "id": "publisher-10",
+          "name": "Reuters"
+        }
+      }
+    ]
+  },
+  {
+    "title": "Trending",
+    "data": [
+      {
+        "id": "news-4",
+        "title": "Expo SDK 50 Released: Unveiling Exciting New Features and Enhanced Developer Experience",
+        "body": "Looong text",
+        "image": "https://picsum.photos/id/870/200/300?grayscale&blur=2",
+        "created_at": "2025-03-06T12:00:00Z",
+        "author": {
+          "id": "author-4",
+          "name": "Kim Jong Un"
+        },
+        "publisher": {
+          "id": "publisher-4",
+          "name": "CNN News"
+        }
+      },
+      {
+        "id": "news-5",
+        "title": "Exploring JavaScript's New Features for 2025: What's New and What to Expect",
+        "body": "Looong text",
+        "image": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/images/5.jpeg",
+        "created_at": "2025-03-05T02:00:00Z",
+        "author": {
+          "id": "author-5",
+          "name": "Major Lipstick"
+        },
+        "publisher": {
+          "id": "publisher-5",
+          "name": "WIRED UK"
+        }
+      },
+      {
+        "id": "news-6",
+        "title": "TypeScript 6.0 Announced: Everything You Need to Know About the Latest Features and Enhancements",
+        "body": "Looong text",
+        "image": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/images/6.jpg",
+        "created_at": "2025-03-04T12:00:00Z",
+        "author": {
+          "id": "author-1",
+          "name": "Avatar the airbender"
+        },
+        "publisher": {
+          "id": "publisher-1",
+          "name": "The Athletic"
+        }
+
+      },
+      {
+        "id": "news-16",
+        "title": "Meta Announces Horizon 3: The Future of Virtual Reality Communities",
+        "body": "Looong text",
+        "image": "https://yavuzceliker.github.io/sample-images/image-1.jpg",
+        "created_at": "2025-03-08T01:00:00Z",
+        "author": {
+          "id": "author-11",
+          "name": "Clark Kent"
+        },
+        "publisher": {
+          "id": "publisher-11",
+          "name": "Business Insider"
+        }
+      },
+      {
+        "id": "news-17",
+        "title": "Bitcoin Hits All-Time High of $150,000 Amidst Crypto Boom",
+        "body": "Looong text",
+        "image": "https://github.com/yavuzceliker/sample-images/blob/main/images/image-100.jpg",
+        "created_at": "2025-03-07T20:00:00Z",
+        "author": {
+          "id": "author-12",
+          "name": "Bruce Wayne"
+        },
+        "publisher": {
+          "id": "publisher-12",
+          "name": "CoinDesk"
+        }
+      },
+      {
+        "id": "news-18",
+        "title": "Netflix Announces Interactive Movies with AI-Powered Storytelling",
+        "body": "Looong text",
+        "image": "https://github.com/yavuzceliker/sample-images/blob/main/images/image-132.jpg",
+        "created_at": "2025-03-07T15:00:00Z",
+        "author": {
+          "id": "author-13",
+          "name": "Geralt of Rivia"
+        },
+        "publisher": {
+          "id": "publisher-13",
+          "name": "Variety"
+        }
+      }
+    ]
+  },
+  {
+    "title": "For You",
+    "data": [
+      {
+        "id": "news-7",
+        "title": "Vite vs Webpack: A Comprehensive Comparison to Help You Choose the Right Tool for Your Projects",
+        "body": "Looong text",
+        "image": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/images/7.jpeg",
+        "created_at": "2025-03-04T12:00:00Z",
+        "author": {
+          "id": "author-2",
+          "name": "King T'Challa"
+        },
+        "publisher": {
+          "id": "publisher-2",
+          "name": "The Guardian"
+        }
+      },
+      {
+        "id": "news-8",
+        "title": "Mastering State Management in React: A Deep Dive into Popular Strategies and Best Practices",
+        "body": "Looong text",
+        "image": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/images/8.jpg",
+        "created_at": "2025-03-03T12:00:00Z",
+        "author": {
+          "id": "author-3",
+          "name": "Bruice Wayne"
+        },
+        "publisher": {
+          "id": "publisher-3",
+          "name": "NBC News"
+        }
+      },
+      {
+        "id": "news-9",
+        "title": "Server-Side Rendering in React: Best Practices for Optimizing Performance and SEO",
+        "body": "Looong text",
+        "image": "https://notjustdev-dummy.s3.us-east-2.amazonaws.com/images/9.jpg",
+        "created_at": "2025-03-02T12:00:00Z",
+        "author": {
+          "id": "author-4",
+          "name": "Henry Ford"
+        },
+        "publisher": {
+          "id": "publisher-4",
+          "name": "FOX News"
+        }
+      },
+      {
+        "id": "news-10",
+        "title": "Discover the Newest React UI Libraries to Try in 2025 for Building Stunning Interfaces",
+        "body": "Looong text",
+        "image": "https://picsum.photos/id/7/367/267",
+        "created_at": "2025-03-02T12:00:00Z",
+        "author": {
+          "id": "author-5",
+          "name": "Mr Fantastic"
+        },
+        "publisher": {
+          "id": "publisher-5",
+          "name": "ESPN"
+        }
+      },
+      {
+        "id": "news-21",
+        "title": "How to Build Scalable Microservices with Node.js in 2025",
+        "body": "Looong text",
+        "image": "https://picsum.photos/id/20/367/267",
+        "created_at": "2025-03-06T09:00:00Z",
+        "author": {
+          "id": "author-16",
+          "name": "Tom Reynolds"
+        },
+        "publisher": {
+          "id": "publisher-16",
+          "name": "Deadpool"
+        }
+      },
+      {
+        "id": "news-22",
+        "title": "Exploring the Future of Quantum Computing: What to Expect by 2030",
+        "body": "Looong text",
+        "image": "https://fastly.picsum.photos/id/29/4000/2670.jpg?hmac=rCbRAl24FzrSzwlR5tL-Aqzyu5tX_PA95VJtnUXegGU",
+        "created_at": "2025-03-05T16:00:00Z",
+        "author": {
+          "id": "author-17",
+          "name": "Ryan Reynolds"
+        },
+        "publisher": {
+          "id": "publisher-17",
+          "name": "Scientific American"
+        }
+      },
+      {
+        "id": "news-23",
+        "title": "Mastering React Server Components: Best Practices and Tips",
+        "body": "Looong text",
+        "image": "https://picsum.photos/id/28/367/267",
+        "created_at": "2025-03-05T12:00:00Z",
+        "author": {
+          "id": "author-18",
+          "name": "Mary Jane"
+        },
+        "publisher": {
+          "id": "publisher-18",
+          "name": "CSS-Tricks"
+        }
+      },
+      {
+        "id": "news-24",
+        "title": "10 Underrated Open-Source Libraries You Should Try in 2025",
+        "body": "Looong text",
+        "image": "https://picsum.photos/id/15/367/267",
+        "created_at": "2025-03-04T20:00:00Z",
+        "author": {
+          "id": "author-19",
+          "name": "Hannah Fischer"
+        },
+        "publisher": {
+          "id": "publisher-19",
+          "name": "Panda Po"
+        }
+      },
+      {
+        "id": "news-25",
+        "title": "Exploring Edge Computing: The Next Frontier in Web Development",
+        "body": "Looong text",
+        "image": "https://fastly.picsum.photos/id/16/367/267.jpg?hmac=ZyyuET1a6X-Ym6MXK8OyHrdWFJiLI4To0iYLTlyrD-0",
+        "created_at": "2025-03-04T10:00:00Z",
+        "author": {
+          "id": "author-20",
+          "name": "Sang Chi"
+        },
+        "publisher": {
+          "id": "publisher-20",
+          "name": "Medium"
+        }
+      }
+    ]
+  }
+  
+]

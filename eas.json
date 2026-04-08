@@ -1,0 +1,26 @@
+{
+  "cli": {
+    "version": ">= 16.17.3"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "production": {
+      "distribution": "store",
+      "android": {
+        "buildType": "app-bundle",
+        "gradleCommand": ":app:bundleRelease"
+      },
+      "env": {
+        "EXPO_OPTIMIZE": "1"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
